@@ -1,0 +1,10 @@
+from_stage	to_stage	required_handoff
+01_Spatial_transcriptomics	10_Figure_generation	Spatial regions, pathway/task scores, CNV scores, patient-level region summaries and signed-distance outputs
+02_Kpy_CUT_Tag	03_Single_cell_analysis	CUT&Tag evidence and included frozen 314-gene list; exact historical 57-pair TCGA-LUAD DESeq2 derivation script and patient roster are unavailable
+03_Single_cell_analysis	04_Cell_communication	Integration and REF01-V2 view scripts are included; external H5AD objects, reviewed annotations, malignancy labels, patient/source mapping and frozen epithelial AUCell scores are required
+04_Cell_communication	10_Figure_generation	CellChat/LIANA communications, NicheNet targets (Figure 3D), patient-level LR support (Figure 3E), TF activity and PROGENy pathway outputs (Figure 3G); CytoSig remains separate
+05_KpySig_model	06_Immune_analysis	Frozen KpySig feature definition, model object, coefficients and projection interface
+05_KpySig_model	07_Therapeutic_targets	Frozen 218-feature RSF model/projection interface and risk labels where specified
+07_Therapeutic_targets	10_Figure_generation	Target prioritization, dependency, drug prediction and drug-target mapping summaries
+08_Virtual_knockout	10_Figure_generation	PLK4 perturbation outputs and Kpy-network response summaries
+09_Molecular_docking	10_Figure_generation	Docking poses, scores, RMSD/contact summaries and structure-rendering inputs
