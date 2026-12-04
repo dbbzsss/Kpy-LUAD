@@ -1,0 +1,1 @@
+Scripts for spatial region annotation, spatial pathway/metabolic scoring, spatial CNV summaries, boundary-distance analysis and SPOTlight deconvolution. Raw spatial data, H&E images, spatial coordinates and frozen outputs are external inputs.
